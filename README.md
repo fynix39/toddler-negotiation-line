@@ -1,4 +1,4 @@
-# Three Bowls, Two More Stories
+# Only My Ears Are Awake
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 [![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/fynix39/toddler-negotiation-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/leaderboard)
@@ -8,13 +8,12 @@ Entry for the make.fun bounty "Toddler's One-Line Negotiation": one funny line,
 at most 120 characters, that a toddler says while negotiating bedtime,
 vegetables, or one more story with a parent.
 
-The line (89 characters):
+The line (72 characters):
 
-> That bear story had three bowls, Mama. Three stories! You read one, I get two more, okay?
+> Shhh, Mama, I'm sleeping. Only my ears are awake. One more dragon story?
 
-The toddler counts the bear story's three bowls as three stories, decides the
-parent has only paid one, and collects the other two — a child's counting
-logic turned into a bedtime debt.
+The toddler is already asleep, officially — only the ears stayed up, and the
+ears would like one more dragon story.
 
 ## Run
 

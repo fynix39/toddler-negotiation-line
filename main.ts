@@ -1,10 +1,11 @@
 import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One toddler negotiating one more story, counting the bear story's bowls
-// as three stories owed. 89 characters, inside the 1-120 gate.
+// One toddler who is "already sleeping" negotiating one more dragon story
+// for the only part still awake: the ears. 72 characters, inside the
+// 1-120 gate.
 const line =
-  "That bear story had three bowls, Mama. Three stories! You read one, I get two more, okay?";
+  "Shhh, Mama, I'm sleeping. Only my ears are awake. One more dragon story?";
 
 if (
   line.length < 1 ||
